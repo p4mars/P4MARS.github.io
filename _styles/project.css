@@ -144,6 +144,22 @@
   text-transform: uppercase;
 }
 
+.activity-outcomes {
+  margin: 0 0 32px 0;
+  padding-left: 24px;
+  border-left: 2px solid var(--light-gray);
+}
+
+.activity-outcomes > h3 {
+  margin: 8px 0 0 0;
+  font-size: 1.1rem;
+}
+
+.activity-outcomes .project-image img {
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
 .thesis {
   display: flex;
   align-items: flex-start;

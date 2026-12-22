@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://p4mars.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://p4mars.github.io/" rel="alternate" type="text/html" /><updated>2026-12-22T09:01:40+00:00</updated><id>https://p4mars.github.io/feed.xml</id><title type="html">p4MARS Lab</title><subtitle>The p4MARS Lab at TU Delft builds perception and world models that let robots understand and act in factories, infrastructure and space.</subtitle><entry><title type="html">In-Orbit Assembly</title><link href="https://p4mars.github.io/vacancy/master-project-in-orbit-assembly/" rel="alternate" type="text/html" title="In-Orbit Assembly" /><published>2026-11-16T00:00:00+00:00</published><updated>2026-11-23T21:55:35+00:00</updated><id>https://p4mars.github.io/vacancy/master-project-in-orbit-assembly</id><content type="html" xml:base="https://p4mars.github.io/vacancy/master-project-in-orbit-assembly/"><![CDATA[<p>Large structures in space, such as telescopes, antennas and habitats, cannot be launched in one piece. They have to be assembled in orbit, by robots, with little or no human intervention and with very limited communication with the ground. This project studies the perception side of that problem: how a robot builds and maintains an understanding of the structure it is assembling.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://p4mars.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://p4mars.github.io/" rel="alternate" type="text/html" /><updated>2026-12-22T11:08:54+00:00</updated><id>https://p4mars.github.io/feed.xml</id><title type="html">p4MARS Lab</title><subtitle>The p4MARS Lab at TU Delft builds perception and world models that let robots understand and act in factories, infrastructure and space.</subtitle><entry><title type="html">In-Orbit Assembly</title><link href="https://p4mars.github.io/vacancy/master-project-in-orbit-assembly/" rel="alternate" type="text/html" title="In-Orbit Assembly" /><published>2026-11-16T00:00:00+00:00</published><updated>2026-11-23T21:55:35+00:00</updated><id>https://p4mars.github.io/vacancy/master-project-in-orbit-assembly</id><content type="html" xml:base="https://p4mars.github.io/vacancy/master-project-in-orbit-assembly/"><![CDATA[<p>Large structures in space, such as telescopes, antennas and habitats, cannot be launched in one piece. They have to be assembled in orbit, by robots, with little or no human intervention and with very limited communication with the ground. This project studies the perception side of that problem: how a robot builds and maintains an understanding of the structure it is assembling.</p>
 
 <p><strong>What you will work on</strong></p>
 
@@ -18,9 +18,59 @@
 
 <p>To apply, email <a href="mailto:R.Sabzevari@tudelft.nl">Reza Sabzevari</a> with your CV, your transcript of records and a short motivation. TU Delft students should also include the information listed under <em>How to apply</em> on the <a href="/vacancy">Vacancy</a> page.</p>
 
-<!-- TODO: please review this draft description; daily supervisor still to be confirmed -->]]></content><author><name>reza-sabzevari</name></author><category term="master-project" /><summary type="html"><![CDATA[Large structures in space, such as telescopes, antennas and habitats, cannot be launched in one piece. They have to be assembled in orbit, by robots, with little or no human intervention and with very limited communication with the ground. This project studies the perception side of that problem: how a robot builds and maintains an understanding of the structure it is assembling.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://p4mars.github.io/images/vacancy/in-orbit-assembly.svg" /><media:content medium="image" url="https://p4mars.github.io/images/vacancy/in-orbit-assembly.svg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Postdoctoral Researcher (LiT)</title><link href="https://p4mars.github.io/vacancy/postdoc-lit/" rel="alternate" type="text/html" title="Postdoctoral Researcher (LiT)" /><published>2026-11-16T00:00:00+00:00</published><updated>2026-11-23T21:55:35+00:00</updated><id>https://p4mars.github.io/vacancy/postdoc-lit</id><content type="html" xml:base="https://p4mars.github.io/vacancy/postdoc-lit/"><![CDATA[<!-- TODO: add position description, requirements and how to apply -->
+<!-- TODO: please review this draft description; daily supervisor still to be confirmed -->]]></content><author><name>reza-sabzevari</name></author><category term="master-project" /><summary type="html"><![CDATA[Large structures in space, such as telescopes, antennas and habitats, cannot be launched in one piece. They have to be assembled in orbit, by robots, with little or no human intervention and with very limited communication with the ground. This project studies the perception side of that problem: how a robot builds and maintains an understanding of the structure it is assembling.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://p4mars.github.io/images/vacancy/in-orbit-assembly.svg" /><media:content medium="image" url="https://p4mars.github.io/images/vacancy/in-orbit-assembly.svg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Postdoctoral Researcher: Active Robotic Inspection for Automated NDT (LiT)</title><link href="https://p4mars.github.io/vacancy/postdoc-lit/" rel="alternate" type="text/html" title="Postdoctoral Researcher: Active Robotic Inspection for Automated NDT (LiT)" /><published>2026-11-16T00:00:00+00:00</published><updated>2026-12-22T09:41:52+00:00</updated><id>https://p4mars.github.io/vacancy/postdoc-lit</id><content type="html" xml:base="https://p4mars.github.io/vacancy/postdoc-lit/"><![CDATA[<p>Do you want to build robots that decide for themselves where to look? Join the p4MARS lab at TU Delft and develop information-driven robotic inspection for automated NDT of aircraft structures.</p>
 
-<p>Details will be announced soon. Interested candidates are welcome to contact <a href="mailto:R.Sabzevari@tudelft.nl">Reza Sabzevari</a> in the meantime.</p>]]></content><author><name>reza-sabzevari</name></author><category term="postdoc-position" /><summary type="html"><![CDATA[]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://p4mars.github.io/images/projects/automated-ndt.svg" /><media:content medium="image" url="https://p4mars.github.io/images/projects/automated-ndt.svg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Research Assistant: Foundation Models</title><link href="https://p4mars.github.io/vacancy/ra-foundation-models/" rel="alternate" type="text/html" title="Research Assistant: Foundation Models" /><published>2026-11-16T00:00:00+00:00</published><updated>2026-11-23T21:55:35+00:00</updated><id>https://p4mars.github.io/vacancy/ra-foundation-models</id><content type="html" xml:base="https://p4mars.github.io/vacancy/ra-foundation-models/"><![CDATA[<p>p4MARS develops open-source, interactive teaching material on machine learning and foundation models, so that students can experiment with modern perception and language models rather than only read about them. As a research assistant you help turn our research and course content into material that others can run.</p>
+<p>Inspection is crucial in aircraft maintenance, and components such as composite door frames combine curved geometry, tight radii, ply drops and dense fastener rows. Today’s robotic NDT is built around one technique and one part: scan paths are taught by hand and repeated with the same effort on low- and high-risk areas.</p>
+
+<p>We want a robot that works this out for itself. Given a component, it should recognise the part, read off the inspection parameters from its geometry, material and structural features, and plan a collision-free scan that covers the surface, whatever the NDT modality.</p>
+
+<p>The project is part of <a href="https://luchtvaartintransitie.nl/en/">Luchtvaart in Transitie</a> (LiT, Aviation in Transition), a national programme funded by the Dutch National Growth Fund that works towards climate-neutral aviation. You will join its project meetings and contribute to the umbrella programme.</p>
+
+<p><strong>What you will do</strong></p>
+
+<p>You will lead the scientific core of the project:</p>
+
+<ul>
+  <li>Plan where to sense and how to move together, maximising information gain under stand-off, incidence-angle and coverage constraints.</li>
+  <li>Adapt scanning density and behaviour to the data quality you get back.</li>
+  <li>Keep the planner modality-agnostic, so it serves ultrasonic, eddy-current and thermographic inspection alike.</li>
+  <li>Build a digital twin that remembers past inspections and defects, and prioritises where to look next time.</li>
+  <li>Validate on real aircraft components with a mobile manipulator, benchmarked against current practice.</li>
+</ul>
+
+<p>You will work with the Royal Netherlands Aerospace Centre (NLR) and Collins Aerospace, help supervise PhD and MSc students, publish in leading robotics venues, and help shape follow-up proposals. The position is hosted by the p4MARS lab in the Department of Aerospace Structures and Materials.</p>
+
+<p><strong>What we look for</strong></p>
+
+<ul>
+  <li>A PhD in robotics, computer vision, computer science, mechanical or aerospace engineering, or something close.</li>
+  <li>A strong track record in robot perception, active perception or motion planning.</li>
+  <li>Comfort with probabilistic estimation and information theory: Bayesian filtering, next-best-view planning, information-gain metrics.</li>
+  <li>Experience with 3D perception: point clouds, registration to CAD models, scene understanding.</li>
+  <li>Solid C++ and/or Python, with hands-on ROS 2 and real robot hardware.</li>
+  <li>Someone who enjoys working with industry partners and students, in good written and spoken English.</li>
+  <li>A plus, not a must: NDT techniques (ultrasonic, eddy current, thermography), mobile manipulation or digital twins.</li>
+</ul>
+
+<p><strong>Conditions</strong></p>
+
+<ul>
+  <li>A two-year contract, 38–40 hours a week, starting as soon as you can.</li>
+  <li>At the Faculty of Aerospace Engineering, Kluyverweg 1 in Delft.</li>
+  <li>Salary and benefits follow the Dutch universities’ collective labour agreement: ABP pension, a yearly budget you spend as you choose, 232 hours of leave, paid parental leave and a flexible week.</li>
+  <li>Moving here? The Coming to Delft Service helps you settle in, and the Dual Career Programme helps your partner find their way in the Netherlands.</li>
+</ul>
+
+<p><strong>How to apply</strong></p>
+
+<ul>
+  <li><strong>Deadline: 15 January 2027.</strong> Apply through the <a href="https://careers.tudelft.nl/job/Delft-Postdoc-Active-Robotic-Inspection-for-Automated-NDT-2628-CD/1380810557/">TU Delft vacancy portal</a>.</li>
+  <li><strong>Send us two documents:</strong> a CV including your list of publications, and a motivation letter saying why you are applying, what makes you suitable and what you hope to achieve here.</li>
+  <li><strong>Address your application</strong> to Dr. ir. Reza Sabzevari.</li>
+  <li><strong>Online only.</strong> Applications sent by email or post are not processed.</li>
+  <li><strong>Knowledge security check.</strong> This can be part of the selection procedure: TU Delft carries out a risk assessment in the final stages of recruitment, based on your CV and motivation letter, to prevent the unwanted transfer of sensitive knowledge.</li>
+  <li><strong>Questions?</strong> Contact <a href="mailto:R.Sabzevari@tudelft.nl">Reza Sabzevari</a>, about the vacancy or the selection procedure.</li>
+</ul>]]></content><author><name>reza-sabzevari</name></author><category term="postdoc-position" /><summary type="html"><![CDATA[Do you want to build robots that decide for themselves where to look? Join the p4MARS lab at TU Delft and develop information-driven robotic inspection for automated NDT of aircraft structures.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://p4mars.github.io/images/projects/automated-ndt.svg" /><media:content medium="image" url="https://p4mars.github.io/images/projects/automated-ndt.svg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Research Assistant: Foundation Models</title><link href="https://p4mars.github.io/vacancy/ra-foundation-models/" rel="alternate" type="text/html" title="Research Assistant: Foundation Models" /><published>2026-11-16T00:00:00+00:00</published><updated>2026-11-23T21:55:35+00:00</updated><id>https://p4mars.github.io/vacancy/ra-foundation-models</id><content type="html" xml:base="https://p4mars.github.io/vacancy/ra-foundation-models/"><![CDATA[<p>p4MARS develops open-source, interactive teaching material on machine learning and foundation models, so that students can experiment with modern perception and language models rather than only read about them. As a research assistant you help turn our research and course content into material that others can run.</p>
 
 <p><strong>What you will do</strong></p>
 
