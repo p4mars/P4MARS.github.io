@@ -2,6 +2,20 @@
 # Fields: title, description, date, end_date (optional), venue (optional), link, image,
 #         precision (optional; "month" shows only month and year)
 
+- title: "Open position: Postdoc in Active Robotic Inspection for Automated NDT"
+  description: "We are hiring a postdoctoral researcher to develop information-driven robotic inspection for automated non-destructive testing of aircraft structures, within the Luchtvaart in Transitie programme and together with NLR and Collins Aerospace. Two-year position; apply by 15 January 2027."
+  date: "2026-12-22"
+  venue: TU Delft, Faculty of Aerospace Engineering
+  link: https://careers.tudelft.nl/job/Delft-Postdoc-Active-Robotic-Inspection-for-Automated-NDT-2628-CD/1380810557/
+  image: images/projects/automated-ndt.svg
+
+- title: Paper accepted at Eurographics 2027
+  description: "Our paper Stereo-Guided Neural Surface Reconstruction from Photometric Normals has been accepted at Eurographics 2027 (Computer Graphics Forum). It uses approximate stereo depth to organize photometric-stereo normals across views and to localize early neural surface fitting, without adding a depth-regression loss. On LUCES-MV and DiLiGenT-MV it lowers Chamfer distance on all fifteen objects over the state-of-the-art RNb-NeuS2. The manuscript, code and project page will follow once the paper is published. Eurographics 2027 takes place in Lucca, Italy, on 10–14 May 2027."
+  date: "2026-12-22"
+  venue: Eurographics 2027
+  link: https://conferences.eg.org/eg2027/
+  image: images/research/stereo-guided-nsr_teaser.webp
+
 - title: p4MARS joins Robots in Business
   description: p4MARS takes part in Robots in Business, the annual RoboHouse event on business applications of robotics and embodied AI, with a live demo of open-vocabulary navigation and manipulation built on T-FunS3D.
   date: "2026-11-19"

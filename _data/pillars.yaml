@@ -18,7 +18,7 @@
 
 - title: Actionable World Models
   icon: fa-solid fa-earth-europe
-  description: Interaction-aware models of the physical world that couple perception with action, supporting active and distributed perception for embodied, physically grounded agents.
+  description: Interaction-aware models of the physical world that couple perception with action, supporting active and distributed perception for embodied, physically grounded agents. Here a robot decides for itself where to look next, planning sensing and motion together to gain the most information at the least cost, from robotic NDT of aircraft structures to in-orbit assembly.
   link: research
   items:
     - project: Transferable Spatial Intelligence

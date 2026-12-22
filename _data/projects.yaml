@@ -3,6 +3,7 @@
 #         buttons (optional), tags (optional),
 #         people (member slugs from _members), vacancies (post slugs: file name without the date),
 #         activities (optional list of sub-projects with the same fields; shown on the project page),
+#         outcomes (optional list of title, label, icon, image, description, buttons; shown on the project page),
 #         sponsors (list of name, logo or text, caption (optional), link)
 
 - title: Transferable Spatial Intelligence
@@ -68,16 +69,52 @@
       people:
         - samuel-bruin
         - xuejiao-luo
+      outcomes:
+        - title: "Stereo-Guided Neural Surface Reconstruction from Photometric Normals"
+          label: Publication · Eurographics 2027
+          icon: fa-solid fa-file-lines
+          image: images/research/stereo-guided-nsr_teaser.webp
+          description: >-
+            Accepted at Eurographics 2027 (Computer Graphics Forum). Photometric stereo measures local
+            surface orientation in fine detail, but orientation alone does not say where the surface
+            lies along a camera ray. We use approximate multi-view stereo depth as a structural cue
+            rather than a regression target: it associates observations of the same surface element
+            across views, those normals are fused into a confidence-weighted consensus, ray sampling is
+            reweighted so repeated observations do not dominate, and during early optimization depth
+            temporarily advances the near bounds of selected rays before the original intervals are
+            restored for normal-driven refinement. This avoids an extra depth loss that would have to be
+            balanced against normal fitting. On LUCES-MV and DiLiGenT-MV the method lowers Chamfer
+            distance on all fifteen objects over the state-of-the-art RNb-NeuS2, cutting mean error from
+            0.369 to 0.283 mm on LUCES-MV, with visibly better surface continuity in difficult regions.
+            Recovering both global shape deviations and local surface irregularities at this level
+            matters for in-process inspection and quality assessment in lightweight composite
+            manufacturing. The manuscript, code and project page will be linked here once the paper is
+            published.
+          buttons:
+            - type: link
+              text: Eurographics 2027
+              link: https://conferences.eg.org/eg2027/
     - title: Automated Non-Destructive Testing (NDT)
       icon: fa-solid fa-magnifying-glass-chart
       image: images/projects/automated-ndt.svg
       description: >-
-        Inspecting aircraft structures for hidden damage is slow, manual work. We develop robotic,
-        perception-driven non-destructive testing that plans and executes inspections autonomously,
-        registers sensor data to a digital model of the part, and flags defects for maintenance.
+        Inspecting aircraft structures for hidden damage is slow, manual work: scan paths are taught
+        by hand, built around a single technique and a single part, and repeated with the same effort
+        on low- and high-risk areas. We develop an adaptive robotic framework that automates
+        inspection independently of the NDT modality and the component. Given a part, the system
+        recognises it, derives the inspection parameters from its geometry, material and structural
+        features, and plans an optimised, collision-free scanning strategy with complete surface
+        coverage. Information-theoretic planning decides where to sense and how to move, maximising
+        information gain under stand-off, incidence-angle and coverage constraints, while
+        modality-agnostic sensor models let the same planner serve ultrasonic, eddy-current and
+        thermographic inspection. A digital twin reuses past inspections and detected defects to
+        prioritise regions of interest next time. Validation is on representative aircraft components
+        with a mobile manipulator, together with the Royal Netherlands Aerospace Centre (NLR) and
+        Collins Aerospace.
       tags:
         - inspection
         - NDT
+        - active perception
       vacancies:
         - postdoc-lit
 

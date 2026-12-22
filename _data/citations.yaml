@@ -166,6 +166,31 @@
   - Robotics
   plugin: sources.py
   file: sources.yaml
+- type: paper
+  title: Stereo-Guided Neural Surface Reconstruction from Photometric Normals
+  authors:
+  - Xuejiao Luo
+  - Reza Sabzevari
+  publisher: Computer Graphics Forum 46(2) &middot; Eurographics 2027
+  date: '2027-05-10'
+  link: https://conferences.eg.org/eg2027/
+  description: 'We use approximate stereo depth as a structural cue rather than a
+    regression target: it associates photometric-stereo normals across views for
+    confidence-weighted fusion, reweights ray sampling so repeated observations do
+    not dominate, and temporarily guides the near bounds of selected rays during
+    early neural SDF fitting. The method lowers Chamfer distance on all fifteen
+    objects of LUCES-MV and DiLiGenT-MV over the state-of-the-art RNb-NeuS2.'
+  image: images/research/stereo-guided-nsr_teaser.webp
+  buttons:
+  - type: link
+    text: Eurographics 2027
+    link: https://conferences.eg.org/eg2027/
+  tags:
+  - 3D Reconstruction
+  - Photometric Stereo
+  - Digital Twins
+  plugin: sources.py
+  file: sources.yaml
 - type: patent
   title: Method for determining objects in an environment for SLAM
   authors:

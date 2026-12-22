@@ -38,6 +38,8 @@ seo_description: "Spatial and agentic intelligence, actionable world models and 
 
 ## Highlighted
 
+{% include citation.html lookup="Stereo-Guided Neural Surface Reconstruction" style="rich" %}
+
 {% include citation.html lookup="T-FunS3D" style="rich" %}
 
 {% include section.html %}

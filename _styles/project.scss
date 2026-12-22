@@ -158,6 +158,24 @@
   text-transform: uppercase;
 }
 
+// outcomes listed under an activity on a project page
+.activity-outcomes {
+  margin: 0 0 32px 0;
+  padding-left: 24px;
+  border-left: 2px solid var(--light-gray);
+}
+
+.activity-outcomes > h3 {
+  margin: 8px 0 0 0;
+  font-size: 1.1rem;
+}
+
+// wide teaser figures should be shown whole, not cropped
+.activity-outcomes .project-image img {
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
 // thesis list on the Education page
 .thesis {
   display: flex;

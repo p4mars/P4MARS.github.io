@@ -28,4 +28,14 @@ seo_description: "Luchtvaart in Transitie (LiT): p4MARS develops 3D modeling of 
 {% for a in project.activities %}
 {% assign anchor = a.title | slugify %}
 {% include project.html id=anchor title=a.title icon=a.icon image=a.image description=a.description tags=a.tags people=a.people vacancies=a.vacancies %}
+{% if a.outcomes %}
+<div class="activity-outcomes">
+<h3>Outcomes</h3>
+{% for o in a.outcomes %}
+<div class="outcome">
+{% include project.html label=o.label title=o.title icon=o.icon image=o.image description=o.description buttons=o.buttons %}
+</div>
+{% endfor %}
+</div>
+{% endif %}
 {% endfor %}
