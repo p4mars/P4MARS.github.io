@@ -20,5 +20,3 @@ jobs:
     if: github.repository != 'greenelab/lab-website-template'
     uses: ./.github/workflows/update-citations.yaml
     secrets: inherit
-    with:
-      open-pr: true
