@@ -57,6 +57,7 @@ seo_description: "Contact the p4MARS Lab at the TU Delft Faculty of Aerospace En
 
 <b>TU Delft Faculty of Aerospace Engineering</b>
 <br>Kluyverweg 1, 2629 HS Delft, The Netherlands
+<br>Office 62N0.35
 
 </div>
 
