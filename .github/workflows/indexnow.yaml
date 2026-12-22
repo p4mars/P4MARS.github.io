@@ -1,0 +1,83 @@
+name: indexnow
+run-name: Submit URLs to IndexNow
+
+on:
+  # called by on-pages, after the site is live
+  workflow_call:
+
+  # run manually by user
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  # public by design: the same value is served at <key>.txt on the site root,
+  # which is how IndexNow verifies that we own the host
+  INDEXNOW_KEY: 0b7c0b1825dd416da9080f6bc847a23b
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+
+    # only run on user instance of template, not template itself
+    if: github.repository != 'greenelab/lab-website-template'
+
+    steps:
+      - name: Get Pages URL
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Submit sitemap URLs to IndexNow
+        uses: actions/github-script@v9
+        env:
+          BASE_URL: ${{ steps.pages.outputs.base_url }}
+          HOST: ${{ steps.pages.outputs.host }}
+        with:
+          script: |
+            const base = process.env.BASE_URL.replace(/\/$/, "");
+            const host = process.env.HOST;
+            const key = process.env.INDEXNOW_KEY;
+
+            // make sure the key file is actually being served, else IndexNow
+            // rejects the whole batch
+            const keyUrl = `${base}/${key}.txt`;
+            const keyResponse = await fetch(keyUrl);
+            const keyText = (await keyResponse.text()).trim();
+            if (!keyResponse.ok || keyText !== key)
+              throw new Error(`Key file at ${keyUrl} missing or wrong (status ${keyResponse.status})`);
+
+            // pull the live sitemap and collect its URLs
+            const sitemapUrl = `${base}/sitemap.xml`;
+            const sitemapResponse = await fetch(sitemapUrl);
+            if (!sitemapResponse.ok)
+              throw new Error(`Could not fetch ${sitemapUrl} (status ${sitemapResponse.status})`);
+            const sitemap = await sitemapResponse.text();
+            const urlList = [...sitemap.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)]
+              .map((match) => match[1])
+              .filter((url) => url.startsWith(base));
+
+            if (!urlList.length)
+              throw new Error(`No URLs found in ${sitemapUrl}`);
+
+            // IndexNow takes at most 10,000 URLs per request
+            if (urlList.length > 10000) urlList.length = 10000;
+
+            core.info(`Submitting ${urlList.length} URLs for ${host}`);
+
+            const response = await fetch("https://api.indexnow.org/indexnow", {
+              method: "POST",
+              headers: { "Content-Type": "application/json; charset=utf-8" },
+              body: JSON.stringify({ host, key, urlList }),
+            });
+            const body = await response.text();
+
+            // 200 accepted, 202 accepted but key still being validated
+            if (response.status !== 200 && response.status !== 202)
+              throw new Error(`IndexNow returned ${response.status}: ${body}`);
+
+            core.info(`IndexNow returned ${response.status}`);
+            await core.summary
+              .addHeading("IndexNow", 3)
+              .addRaw(`Submitted ${urlList.length} URLs for \`${host}\` (status ${response.status}).`)
+              .write();

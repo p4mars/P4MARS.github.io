@@ -26,3 +26,7 @@ jobs:
     needs: update-url
     if: needs.update-url.outputs.files-changed == 'true'
     uses: ./.github/workflows/build-site.yaml
+
+  indexnow:
+    # tell Bing and the other IndexNow engines that the live site changed
+    uses: ./.github/workflows/indexnow.yaml
