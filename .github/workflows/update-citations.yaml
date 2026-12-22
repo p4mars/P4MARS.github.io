@@ -4,10 +4,6 @@ run-name: Update citations
 on:
   # called by on-push/on-pull-request/on-schedule
   workflow_call:
-    inputs:
-      open-pr:
-        type: boolean
-        default: false
 
   # run manually by user
   workflow_dispatch:
@@ -88,24 +84,15 @@ jobs:
           github.event.pull_request.head.repo.full_name == github.repository
         run: cp "$RUNNER_TEMP/citations.yaml" _data/citations.yaml
 
-      - name: Commit citations to main branch
-        if: |
-          steps.files-changed.outputs.files_changed == 'true' &&
-          inputs.open-pr != true &&
-          github.event.number == ''
-        uses: stefanzweifel/git-auto-commit-action@v7
-        with:
-          file_pattern: _data/citations.yaml
-          commit_message: "Update citations"
-
       - name: Open pull request with citations
         if: |
           steps.files-changed.outputs.files_changed == 'true' &&
-          inputs.open-pr == true &&
           github.event.number == ''
         uses: peter-evans/create-pull-request@v8
         with:
           branch: citation-update
+          add-paths: _data/citations.yaml
+          commit-message: "Update citations"
           title: Periodic citation update
           body: |
             To see a live preview of this PR, close (don't merge) and reopen it.
@@ -114,7 +101,6 @@ jobs:
         # committing to fork (head != base) not supported
         if: |
           steps.files-changed.outputs.files_changed == 'true' &&
-          inputs.open-pr != true &&
           github.event.number != '' &&
           github.event.pull_request.head.repo.full_name == github.repository
         uses: stefanzweifel/git-auto-commit-action@v7
