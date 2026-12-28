@@ -55,8 +55,8 @@ seo_description: "Contact the p4MARS Lab in the Department of Aerospace Structur
 
 <div class="center">
 
-<b>TU Delft Faculty of Aerospace Engineering</b>
-<br>Department of Aerospace Structures and Materials
+<b>Department of Aerospace Structures and Materials</b>
+<br>Faculty of Aerospace Engineering, TU Delft
 <br>Kluyverweg 1, 2629 HS Delft, The Netherlands
 <br>Office 62N0.35
 
