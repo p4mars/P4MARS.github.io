@@ -59,9 +59,18 @@
     "addressCountry": "NL"
   },
   "parentOrganization": {
-    "@type": "CollegeOrUniversity",
-    "name": "Delft University of Technology",
-    "url": "https://www.tudelft.nl/en/"
+    "@type": "Organization",
+    "name": "Department of Aerospace Structures and Materials",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Faculty of Aerospace Engineering",
+      "url": "https://www.tudelft.nl/en/ae",
+      "parentOrganization": {
+        "@type": "CollegeOrUniversity",
+        "name": "Delft University of Technology",
+        "url": "https://www.tudelft.nl/en/"
+      }
+    }
   },
   "sameAs": ["https://github.com/p4mars"]
 }
@@ -604,7 +613,7 @@
   <div class="footer-about">
     <span class="footer-title">p4MARS Lab</span>
     
-      <span>Faculty of Aerospace Engineering, Delft University of Technology</span>
+      <span>Department of Aerospace Structures and Materials, Faculty of Aerospace Engineering, Delft University of Technology</span>
     
     
       <span class="footer-muted">Kluyverweg 1, 2629 HS Delft, The Netherlands</span>
