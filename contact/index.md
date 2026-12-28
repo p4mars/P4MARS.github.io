@@ -4,7 +4,7 @@ nav:
   order: 8
   tooltip: Email, address, and location
 seo_title: "Contact | p4MARS Lab, TU Delft Aerospace Engineering"
-seo_description: "Contact the p4MARS Lab at the TU Delft Faculty of Aerospace Engineering, Kluyverweg 1, Delft: email Reza Sabzevari or book a meeting."
+seo_description: "Contact the p4MARS Lab in the Department of Aerospace Structures and Materials, TU Delft Faculty of Aerospace Engineering, Kluyverweg 1, Delft: email Reza Sabzevari or book a meeting."
 ---
 
 {% include section.html size="full" %}
@@ -56,6 +56,7 @@ seo_description: "Contact the p4MARS Lab at the TU Delft Faculty of Aerospace En
 <div class="center">
 
 <b>TU Delft Faculty of Aerospace Engineering</b>
+<br>Department of Aerospace Structures and Materials
 <br>Kluyverweg 1, 2629 HS Delft, The Netherlands
 <br>Office 62N0.35
 

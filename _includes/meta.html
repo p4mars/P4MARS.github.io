@@ -126,9 +126,18 @@
     "addressCountry": "NL"
   },
   "parentOrganization": {
-    "@type": "CollegeOrUniversity",
-    "name": "Delft University of Technology",
-    "url": "https://www.tudelft.nl/en/"
+    "@type": "Organization",
+    "name": "Department of Aerospace Structures and Materials",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Faculty of Aerospace Engineering",
+      "url": "https://www.tudelft.nl/en/ae",
+      "parentOrganization": {
+        "@type": "CollegeOrUniversity",
+        "name": "Delft University of Technology",
+        "url": "https://www.tudelft.nl/en/"
+      }
+    }
   },
   "sameAs": ["https://github.com/{{ site.links.github }}"]
 }

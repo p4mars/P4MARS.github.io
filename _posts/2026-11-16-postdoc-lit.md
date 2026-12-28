@@ -42,7 +42,7 @@ You will work with the Royal Netherlands Aerospace Centre (NLR) and Collins Aero
 **Conditions**
 
 - A two-year contract, 38–40 hours a week, starting as soon as you can.
-- At the Faculty of Aerospace Engineering, Kluyverweg 1 in Delft.
+- In the Department of Aerospace Structures and Materials, Faculty of Aerospace Engineering, Kluyverweg 1 in Delft.
 - Salary and benefits follow the Dutch universities' collective labour agreement: ABP pension, a yearly budget you spend as you choose, 232 hours of leave, paid parental leave and a flexible week.
 - Moving here? The Coming to Delft Service helps you settle in, and the Dual Career Programme helps your partner find their way in the Netherlands.
 
